@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meta video ads · South of Somewhere</title>
+<meta name="claude:search" content="A page of eight short video ad samples in a sideways-scrolling strip, each with a plain label such as product hero or ingredient story. Tap a film to play it with sound. Shows ad sizes and an email contact.">
+<meta name="description" content="Short video ads made from the product photos you already have.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../brand/mark.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--bg:#e9e6de;--ink:#282727;--logo:#090909;--paper:#f1eee7;--line:#d3cec3;--mute:#645f57;--display:"Louisville II","Amatic SC","Arial Narrow",sans-serif;--body:Poppins,system-ui,sans-serif;--pad:clamp(20px,3.4vw,52px);--h:clamp(340px,56svh,620px);color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit} :focus-visible{outline:2px solid var(--logo);outline-offset:4px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad) 0}
+.top a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--logo)}
+.top img{height:40px;width:auto}
+.d{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:.95;color:var(--logo)}
+.top .d{font-size:26px}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px 48px;align-items:end;padding:22px var(--pad) 26px}
+h1{font-size:clamp(44px,5.4vw,84px);text-wrap:balance;max-width:15em}
+.intro p{max-width:36ch}
+.strip{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.strip::-webkit-scrollbar{display:none}
+.row{display:flex;width:max-content;list-style:none;padding:0}
+.row ul{display:flex;list-style:none;padding:0}
+.card{width:calc(var(--h)*var(--r));margin-right:18px;flex:none}
+.card button{display:block;width:100%;height:var(--h);padding:0;border:0;background:var(--line);cursor:pointer}
+.card video{display:block;width:100%;height:100%;object-fit:contain}
+.card h2{font:500 16px/1.35 var(--body);margin-top:12px;color:var(--logo)}
+.card p{font-size:14px;line-height:1.45} .card .tags{color:var(--mute);font-size:13px;margin-top:2px}
+.under{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding:18px var(--pad) 0;color:var(--mute);font-size:14px}
+.ctl{display:flex;gap:4px}
+.ctl button{min-width:44px;min-height:44px;padding:0 12px;border:0;background:none;font:500 14px/1 var(--body);color:var(--logo);cursor:pointer}
+.ctl button:hover,.go a:hover{text-decoration:underline;text-underline-offset:5px}
+.fit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:end;margin:clamp(56px,9vh,110px) var(--pad) 0;padding-top:36px;border-top:1px solid var(--line)}
+.fit h2,.go h2{font-size:clamp(38px,4vw,62px)} .fit p{margin-top:12px;max-width:46ch}
+.sizes{display:flex;align-items:flex-end;gap:22px;list-style:none;padding:0;font-size:13px;line-height:1.35}
+.sizes i{display:block;border:1.5px solid var(--ink);background:var(--paper);height:var(--s);aspect-ratio:var(--a);margin-bottom:10px}
+.sizes b{display:block;font-weight:500;color:var(--logo)}
+.go{margin:clamp(56px,9vh,110px) var(--pad) 0;padding-bottom:56px}
+.go p{margin:12px 0 22px;max-width:44ch}
+.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--logo);color:var(--bg);text-decoration:none;font-weight:500}
+footer{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding:22px var(--pad) 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+dialog{margin:auto;padding:0;border:0;background:none;max-width:100vw;max-height:100dvh;color:var(--bg)}
+dialog::backdrop{background:rgb(9 9 9/.88)}
+dialog video{display:block;max-width:94vw;max-height:calc(100dvh - 90px);background:#000}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:14px}
+.bar button{min-height:48px;padding:0 4px;border:0;background:none;color:inherit;font:500 15px/1 var(--body);cursor:pointer}
+@media (max-width:760px){:root{--h:clamp(330px,54svh,480px)} .intro,.fit{grid-template-columns:minmax(0,1fr)} .intro{padding-top:12px;padding-bottom:20px} .card{margin-right:12px} .sizes{gap:16px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="../" aria-label="South of Somewhere, home"><img src="../brand/mark.png" alt="" onerror="this.outerHTML='<span class=&quot;d&quot;>South of Somewhere</span>'"></a><a class="d" href="#start">Start</a></header>
+<main>
+<section class="intro"><h1 class="d">Video ads from the product photos you already have</h1><p>Short, social-first films for Reels, Stories and the feed. No shoot, no product to ship. Tap any film to play it.</p></section>
+<div class="strip" id="strip" role="region" aria-label="Sample films" tabindex="0"><div class="row"><ul>
+<li class="card" style="--r:9/16"><button type="button" data-film="tavessa" data-title="Texture close-ups: Tavessa olive oil" aria-label="Play Texture close-ups, Tavessa olive oil"><video muted loop playsinline preload="none" poster="img/tavessa.webp" data-src="vid/tavessa-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Texture close-ups</h2><p>Tavessa olive oil</p><p class="tags">Macro · Food · 9:16</p></li>
+<li class="card" style="--r:9/16"><button type="button" data-film="brumelle" data-title="Beauty with voiceover: Brumelle facial mist" aria-label="Play Beauty with voiceover, Brumelle facial mist"><video muted loop playsinline preload="none" poster="img/brumelle.webp" data-src="vid/brumelle-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Beauty with voiceover</h2><p>Brumelle facial mist</p><p class="tags">Model · Voiceover · 9:16</p></li>
+<li class="card" style="--r:9/16"><button type="button" data-film="bramblow" data-title="Ingredient story: Bramblow hot cocoa" aria-label="Play Ingredient story, Bramblow hot cocoa"><video muted loop playsinline preload="none" poster="img/bramblow.webp" data-src="vid/bramblow-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Ingredient story</h2><p>Bramblow hot cocoa</p><p class="tags">Ingredients · Food · 9:16</p></li>
+<li class="card" style="--r:9/16"><button type="button" data-film="halcyra-pop" data-title="New product launch: Halcyra hair wash" aria-label="Play New product launch, Halcyra hair wash"><video muted loop playsinline preload="none" poster="img/halcyra-pop.webp" data-src="vid/halcyra-pop-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>New product launch</h2><p>Halcyra hair wash</p><p class="tags">Launch · On-screen text · 9:16</p></li>
+<li class="card" style="--r:4/5"><button type="button" data-film="velocity" data-title="Product hero: Velocity energy drink" aria-label="Play Product hero, Velocity energy drink"><video muted loop playsinline preload="none" poster="img/velocity.webp" data-src="vid/velocity-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Product hero</h2><p>Velocity energy drink</p><p class="tags">Hero · Motion · 4:5</p></li>
+<li class="card" style="--r:9/16"><button type="button" data-film="emberfolk" data-title="Pour and serve: Emberfolk ginger aperitif" aria-label="Play Pour and serve, Emberfolk ginger aperitif"><video muted loop playsinline preload="none" poster="img/emberfolk.webp" data-src="vid/emberfolk-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Pour and serve</h2><p>Emberfolk ginger aperitif</p><p class="tags">Product demo · Drinks · 9:16</p></li>
+<li class="card" style="--r:9/16"><button type="button" data-film="quill-bark" data-title="Creative visual: Quill &amp; Bark cinnamon extract" aria-label="Play Creative visual, Quill &amp; Bark cinnamon extract"><video muted loop playsinline preload="none" poster="img/quill-bark.webp" data-src="vid/quill-bark-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Creative visual</h2><p>Quill &amp; Bark cinnamon extract</p><p class="tags">Stylised · Food · 9:16</p></li>
+<li class="card" style="--r:9/16"><button type="button" data-film="halcyra-studio" data-title="Same product, second look: Halcyra hair wash" aria-label="Play Same product, second look, Halcyra hair wash"><video muted loop playsinline preload="none" poster="img/halcyra-studio.webp" data-src="vid/halcyra-studio-loop.mp4" aria-hidden="true" tabindex="-1"></video></button><h2>Same product, second look</h2><p>Halcyra hair wash</p><p class="tags">Remix · Beauty · 9:16</p></li>
+</ul></div></div>
+<div class="under"><span>Concept films for fictional brands, made with AI.</span><span class="ctl"><button type="button" id="prev" aria-label="Previous films">Back</button><button type="button" id="hold">Pause</button><button type="button" id="next" aria-label="More films">Next</button></span></div>
+<section class="fit"><div><h2 class="d">One idea, every placement</h2><p>We cut each film for the places your ads run, so nothing important gets lost off the edge.</p></div>
+<ul class="sizes"><li><i style="--s:112px;--a:9/16"></i><b>9:16</b>Reels, Stories</li><li><i style="--s:86px;--a:4/5"></i><b>4:5</b>Feed</li><li><i style="--s:70px;--a:1"></i><b>1:1</b>Carousel</li><li><i style="--s:54px;--a:16/9"></i><b>16:9</b>Web, YouTube</li></ul></section>
+<section class="go" id="start"><h2 class="d">Show us your product</h2><p>Send a link to your store. We'll reply with an idea for your next ad.</p><a href="mailto:admin@southofsomewhere.studio?subject=An%20ad%20idea%20for%20my%20product">admin@southofsomewhere.studio</a></section>
+</main>
+<footer><span>South of Somewhere · The Creative Intelligence Studio</span><a href="../">southofsomewhere.studio</a></footer>
+<dialog id="box" aria-label="Film"><div class="bar"><span id="cap"></span><button type="button" id="shut">Close</button></div><video id="big" controls playsinline></video></dialog>
+<script>
+(()=>{
+const $=i=>document.getElementById(i),strip=$('strip'),row=strip.firstElementChild,first=row.firstElementChild,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const twin=first.cloneNode(true);twin.setAttribute('aria-hidden','true');twin.querySelectorAll('button').forEach(b=>b.tabIndex=-1);row.append(twin);
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!still){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'0px 160px'});
+row.querySelectorAll('video').forEach(v=>{v.muted=true;io.observe(v)});
+let run=!still,rest=0,over=false,pos=0,last=0;
+const label=()=>{$('hold').textContent=run?'Pause':'Play'};label();
+const wrap=()=>{const w=first.offsetWidth;if(w&&strip.scrollLeft>=w)strip.scrollLeft-=w};
+strip.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')over=true});strip.addEventListener('pointerleave',()=>over=false);
+for(const t of['touchstart','wheel','keydown'])strip.addEventListener(t,()=>rest=performance.now()+3500,{passive:true});
+strip.addEventListener('touchmove',()=>rest=performance.now()+3500,{passive:true});
+strip.addEventListener('scroll',()=>{if(performance.now()<rest||!run)wrap()},{passive:true});
+const go=d=>{rest=performance.now()+3500;if(d<0&&strip.scrollLeft<40)strip.scrollLeft+=first.offsetWidth;strip.scrollBy({left:d*strip.clientWidth*.7,behavior:still?'auto':'smooth'})};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);$('hold').onclick=()=>{run=!run;label()};
+const tick=t=>{const dt=Math.min(t-last,50);last=t;if(run&&!over&&t>rest&&!box.open&&!strip.contains(document.activeElement)){if(Math.abs(pos-strip.scrollLeft)>2)pos=strip.scrollLeft;pos+=dt*.034;strip.scrollLeft=pos;const w=first.offsetWidth;if(pos>=w){pos-=w;strip.scrollLeft=pos}}requestAnimationFrame(tick)};
+const box=$('box'),big=$('big');requestAnimationFrame(tick);
+row.addEventListener('click',e=>{const b=e.target.closest('button[data-film]');if(!b)return;big.src='vid/'+b.dataset.film+'.mp4';$('cap').textContent=b.dataset.title;box.showModal();big.play().catch(()=>{})});
+$('shut').onclick=()=>box.close();box.addEventListener('click',e=>{if(e.target===box)box.close()});box.addEventListener('close',()=>{big.pause();big.removeAttribute('src');big.load();document.activeElement&&document.activeElement.blur()});
+})();
+</script>
+</body>
+</html>
